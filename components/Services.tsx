@@ -6,8 +6,8 @@ import { Service } from '../types';
 const services: Service[] = [
   {
     id: 'decor',
-    title: 'Wedding Decoration',
-    description: 'Breathtaking floral arrangements, stage setups, and thematic designs to make your venue magical.',
+    title: 'Flower & Wedding Decoration',
+    description: 'Specialized flower decorations for weddings and functions. Breathtaking floral arrangements, stage setups, and thematic designs.',
     icon: Flower2,
     price: 'Starts ₹40,000/hr (Floral)',
     image: 'https://images.unsplash.com/photo-1587271407850-8d438ca9fdf2?q=80&w=1170&auto=format&fit=crop'
@@ -68,7 +68,7 @@ const Services: React.FC = () => {
     <section id="services" className="py-24 bg-white">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="text-center mb-16">
-          <motion.h2 
+          <motion.h2
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
@@ -77,7 +77,7 @@ const Services: React.FC = () => {
             Our <span className="text-rose-600">Premium Services</span>
           </motion.h2>
           <p className="text-gray-600 max-w-2xl mx-auto">
-            Comprehensive solutions for weddings, parties, and corporate events. 
+            Comprehensive solutions for weddings, parties, and corporate events.
             Designed to be "Sulabh v Anandmay" (Easy & Joyful).
           </p>
         </div>
@@ -96,9 +96,9 @@ const Services: React.FC = () => {
             >
               {/* Background Image */}
               <div className="absolute inset-0">
-                <img 
-                  src={service.image} 
-                  alt={service.title} 
+                <img
+                  src={service.image}
+                  alt={service.title}
                   className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110"
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-black/90 via-black/50 to-transparent opacity-80 group-hover:opacity-90 transition-opacity" />

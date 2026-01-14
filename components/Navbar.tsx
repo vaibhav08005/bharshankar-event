@@ -56,7 +56,7 @@ const Navbar: React.FC = () => {
               className="flex items-center gap-2 group cursor-pointer"
             >
               <span className={`text-2xl font-bold font-serif transition-colors ${scrolled ? 'text-rose-600' : 'text-white'}`}>
-                Riya<span className={`${scrolled ? 'text-gray-800' : 'text-rose-200'} group-hover:text-rose-400 transition-colors`}>Events</span>
+                Bharshankar<span className={`${scrolled ? 'text-gray-800' : 'text-rose-200'} group-hover:text-rose-400 transition-colors`}> Events</span>
               </span>
             </a>
           </div>
@@ -121,10 +121,11 @@ const Navbar: React.FC = () => {
               ))}
               <div className="pt-4">
                  <a
-                  href="tel:+918888330747"
+                  href="#contact"
+                  onClick={(e) => handleNavClick(e, '#contact')}
                   className="block w-full text-center bg-rose-500 text-white px-5 py-3 rounded-lg font-bold cursor-pointer hover:bg-rose-600 transition-colors"
                 >
-                  Call +91 8888330747
+                  Book Now
                 </a>
               </div>
             </div>

@@ -15,14 +15,14 @@ const reviews: Testimonial[] = [
     id: 2,
     name: "Priya Patil",
     role: "Birthday Party",
-    content: "Riya Events made my daughter's first birthday magical. The theme execution was perfect. Highly recommended for their 'sulabh v anandmay' service.",
+    content: "Bharshankar Events made my daughter's first birthday magical. The theme execution was perfect. Highly recommended for their 'sulabh v anandmay' service.",
     rating: 5
   },
   {
     id: 3,
     name: "Rahul Sharma",
     role: "Corporate Event",
-    content: "Professional, timely, and great value for money. The photography team captured excellent candids. 4.7 stars well deserved!",
+    content: "Professional, timely, and great value for money. The flower decorations were fresh and beautiful. 5 stars well deserved!",
     rating: 5
   }
 ];
@@ -34,12 +34,12 @@ const Testimonials: React.FC = () => {
         <div className="text-center mb-16">
           <h2 className="text-4xl font-serif font-bold text-gray-900 mb-4">Client Love</h2>
           <div className="flex justify-center items-center gap-2 mb-4">
-             <div className="flex text-amber-400">
-                {[1,2,3,4,5].map(i => <Star key={i} fill="currentColor" size={20} />)}
-             </div>
-             <span className="font-bold text-gray-700">4.7/5 Average Rating</span>
+            <div className="flex text-amber-400">
+              {[1, 2, 3, 4, 5].map(i => <Star key={i} fill="currentColor" size={20} />)}
+            </div>
+            <span className="font-bold text-gray-700">5.0/5 Average Rating</span>
           </div>
-          <p className="text-gray-600">Trusted by 85+ Happy Families on Justdial & Google</p>
+          <p className="text-gray-600">Trusted by 214+ Happy Families on Justdial & Google</p>
         </div>
 
         <div className="grid grid-cols-1 md:grid-cols-3 gap-8">

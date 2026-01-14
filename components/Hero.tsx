@@ -31,14 +31,14 @@ const Hero: React.FC = () => {
   return (
     <div id="home" ref={ref} className="relative h-screen w-full overflow-hidden flex items-center justify-center">
       {/* Background Image with Parallax */}
-      <motion.div 
+      <motion.div
         style={{ y, scale, opacity }}
         className="absolute inset-0 z-0"
       >
         <div className="absolute inset-0 bg-gradient-to-b from-black/40 via-black/20 to-black/60 z-10" />
         <img
           src="https://images.unsplash.com/photo-1519741497674-611481863552?q=80&w=2070&auto=format&fit=crop"
-          alt="Luxury Event Decor"
+          alt="Bharshankar Events Decor"
           className="w-full h-full object-cover"
         />
       </motion.div>
@@ -61,7 +61,7 @@ const Hero: React.FC = () => {
           transition={{ duration: 0.8, delay: 0.4 }}
           className="text-5xl md:text-7xl lg:text-8xl font-bold text-white mb-6 font-serif leading-tight"
         >
-          Making Your <br/>
+          Making Your <br />
           <span className="text-transparent bg-clip-text bg-gradient-to-r from-rose-200 to-amber-200">
             Special Moments
           </span>

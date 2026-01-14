@@ -26,9 +26,9 @@ const Gallery: React.FC = () => {
             </p>
           </div>
           <div className="hidden md:block">
-            <a 
-              href="https://www.instagram.com/riya_event_mangement/" 
-              target="_blank" 
+            <a
+              href="https://www.instagram.com/ravi_bharshankar/"
+              target="_blank"
               rel="noopener noreferrer"
               className="text-rose-400 hover:text-rose-300 underline underline-offset-4 transition-colors"
             >
@@ -47,9 +47,9 @@ const Gallery: React.FC = () => {
               transition={{ delay: index * 0.1, duration: 0.5 }}
               className="break-inside-avoid relative group overflow-hidden rounded-xl"
             >
-              <img 
-                src={src} 
-                alt={`Gallery image ${index + 1}`} 
+              <img
+                src={src}
+                alt={`Gallery image ${index + 1}`}
                 className="w-full h-auto object-cover transform transition-transform duration-700 group-hover:scale-110"
               />
               <div className="absolute inset-0 bg-black/50 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-center justify-center">
@@ -58,16 +58,16 @@ const Gallery: React.FC = () => {
             </motion.div>
           ))}
         </div>
-        
+
         <div className="md:hidden mt-8 text-center">
-             <a 
-              href="https://www.instagram.com/riya_event_mangement/" 
-              target="_blank" 
-              rel="noopener noreferrer"
-              className="text-rose-400 font-medium"
-            >
-              See more on Instagram
-            </a>
+          <a
+            href="https://www.instagram.com/ravi_bharshankar/"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="text-rose-400 font-medium"
+          >
+            See more on Instagram
+          </a>
         </div>
       </div>
     </section>
